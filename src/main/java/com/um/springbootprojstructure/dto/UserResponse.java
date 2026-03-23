@@ -1,0 +1,45 @@
+package com.um.springbootprojstructure.dto;
+
+import com.um.springbootprojstructure.entity.Role;
+
+import java.time.Instant;
+import java.util.Set;
+
+public class UserResponse {
+	private Long id;
+	private String publicRef;
+	private String firstName;
+	private String lastName;
+	private String email;
+	private boolean active;
+	private Set<Role> roles;
+	private Instant createdAt;
+	private Instant updatedAt;
+
+	public Long getId() { return id; }
+	public void setId(Long id) { this.id = id; }
+
+	public String getPublicRef() { return publicRef; }
+	public void setPublicRef(String publicRef) { this.publicRef = publicRef; }
+
+	public String getFirstName() { return firstName; }
+	public void setFirstName(String firstName) { this.firstName = firstName; }
+
+	public String getLastName() { return lastName; }
+	public void setLastName(String lastName) { this.lastName = lastName; }
+
+	public String getEmail() { return email; }
+	public void setEmail(String email) { this.email = email; }
+
+	public boolean isActive() { return active; }
+	public void setActive(boolean active) { this.active = active; }
+
+	public Set<Role> getRoles() { return roles; }
+	public void setRoles(Set<Role> roles) { this.roles = roles; }
+
+	public Instant getCreatedAt() { return createdAt; }
+	public void setCreatedAt(Instant createdAt) { this.createdAt = createdAt; }
+
+	public Instant getUpdatedAt() { return updatedAt; }
+	public void setUpdatedAt(Instant updatedAt) { this.updatedAt = updatedAt; }
+}
